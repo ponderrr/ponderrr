@@ -1,0 +1,229 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    /* CSS entrance (not SMIL) — Chromium never starts SMIL clocks for
+       below-viewport images; fill-mode:both degrades to fully-visible. */
+    .card-in { animation: fadeUp 0.9s cubic-bezier(0.25, 1, 0.5, 1) 0.1s both; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .card-in { animation: none; } }
+  </style>
+  <defs>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d9ff"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+      <animate attributeName="x1" dur="14s" values="0%;22%;0%" repeatCount="indefinite"/>
+      <animate attributeName="x2" dur="14s" values="100%;78%;100%" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1f"/>
+      <stop offset="55%" stop-color="#0d1220"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8b949e" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#8b949e" stop-opacity="0.10"/>
+    </linearGradient>
+    <filter id="soft" filterUnits="userSpaceOnUse" x="10" y="0" width="1180" height="320">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <clipPath id="frame"><rect x="150" y="20" width="900" height="380" rx="16"/></clipPath>
+  </defs>
+
+  <g class="card-in">
+
+    <rect x="150" y="20" width="900" height="380" rx="16" fill="url(#sky)" filter="url(#shadow)"/>
+
+    <g clip-path="url(#frame)">
+      <!-- stars -->
+    <circle cx="412.0" cy="51.7" r="1.25" fill="#e6edf3" opacity="0.42">
+      <animate attributeName="opacity" values="0.42;0.11;0.42" dur="3.8s" begin="3.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="654.6" cy="125.8" r="0.97" fill="#e6edf3" opacity="0.36">
+      <animate attributeName="opacity" values="0.36;0.09;0.36" dur="3.2s" begin="1.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="343.0" cy="123.2" r="1.60" fill="#e6edf3" opacity="0.66">
+      <animate attributeName="opacity" values="0.66;0.17;0.66" dur="4.5s" begin="3.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="973.0" cy="40.8" r="0.96" fill="#e6edf3" opacity="0.38">
+      <animate attributeName="opacity" values="0.38;0.10;0.38" dur="5.7s" begin="2.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="491.0" cy="92.7" r="1.13" fill="#e6edf3" opacity="0.62">
+      <animate attributeName="opacity" values="0.62;0.16;0.62" dur="2.9s" begin="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="743.6" cy="45.8" r="1.49" fill="#e6edf3" opacity="0.38">
+      <animate attributeName="opacity" values="0.38;0.09;0.38" dur="4.5s" begin="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="549.6" cy="213.4" r="1.67" fill="#e6edf3" opacity="0.47">
+      <animate attributeName="opacity" values="0.47;0.12;0.47" dur="4.4s" begin="3.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="405.1" cy="220.3" r="1.19" fill="#e6edf3" opacity="0.41">
+      <animate attributeName="opacity" values="0.41;0.10;0.41" dur="4.7s" begin="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="212.4" cy="193.3" r="0.92" fill="#e6edf3" opacity="0.26">
+      <animate attributeName="opacity" values="0.26;0.07;0.26" dur="3.8s" begin="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="550.5" cy="108.3" r="1.33" fill="#e6edf3" opacity="0.44">
+      <animate attributeName="opacity" values="0.44;0.11;0.44" dur="4.1s" begin="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="748.8" cy="216.5" r="1.44" fill="#e6edf3" opacity="0.30">
+      <animate attributeName="opacity" values="0.30;0.07;0.30" dur="3.5s" begin="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="786.5" cy="141.1" r="1.41" fill="#e6edf3" opacity="0.26">
+      <animate attributeName="opacity" values="0.26;0.07;0.26" dur="5.7s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="214.8" cy="147.4" r="1.18" fill="#e6edf3" opacity="0.40">
+      <animate attributeName="opacity" values="0.40;0.10;0.40" dur="3.0s" begin="2.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="769.4" cy="179.2" r="1.55" fill="#e6edf3" opacity="0.59">
+      <animate attributeName="opacity" values="0.59;0.15;0.59" dur="2.9s" begin="1.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="545.2" cy="130.5" r="1.43" fill="#e6edf3" opacity="0.26">
+      <animate attributeName="opacity" values="0.26;0.07;0.26" dur="2.8s" begin="1.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="673.0" cy="165.6" r="1.35" fill="#e6edf3" opacity="0.57">
+      <animate attributeName="opacity" values="0.57;0.14;0.57" dur="5.5s" begin="0.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="406.4" cy="166.2" r="1.21" fill="#e6edf3" opacity="0.33">
+      <animate attributeName="opacity" values="0.33;0.08;0.33" dur="4.7s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="255.1" cy="183.2" r="0.90" fill="#e6edf3" opacity="0.46">
+      <animate attributeName="opacity" values="0.46;0.12;0.46" dur="2.7s" begin="3.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1011.9" cy="45.5" r="0.84" fill="#e6edf3" opacity="0.27">
+      <animate attributeName="opacity" values="0.27;0.07;0.27" dur="5.3s" begin="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="422.3" cy="75.3" r="0.97" fill="#e6edf3" opacity="0.38">
+      <animate attributeName="opacity" values="0.38;0.09;0.38" dur="5.6s" begin="0.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="665.9" cy="80.5" r="0.90" fill="#e6edf3" opacity="0.54">
+      <animate attributeName="opacity" values="0.54;0.13;0.54" dur="3.4s" begin="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="938.3" cy="52.6" r="0.85" fill="#e6edf3" opacity="0.62">
+      <animate attributeName="opacity" values="0.62;0.16;0.62" dur="5.4s" begin="3.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="591.4" cy="96.0" r="1.55" fill="#e6edf3" opacity="0.62">
+      <animate attributeName="opacity" values="0.62;0.15;0.62" dur="4.9s" begin="3.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="216.1" cy="176.2" r="1.26" fill="#e6edf3" opacity="0.53">
+      <animate attributeName="opacity" values="0.53;0.13;0.53" dur="4.6s" begin="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="939.9" cy="97.8" r="0.88" fill="#e6edf3" opacity="0.57">
+      <animate attributeName="opacity" values="0.57;0.14;0.57" dur="5.6s" begin="2.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="781.3" cy="219.9" r="1.20" fill="#e6edf3" opacity="0.56">
+      <animate attributeName="opacity" values="0.56;0.14;0.56" dur="3.7s" begin="0.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="563.2" cy="215.6" r="1.12" fill="#e6edf3" opacity="0.58">
+      <animate attributeName="opacity" values="0.58;0.14;0.58" dur="3.1s" begin="3.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="251.9" cy="103.8" r="1.55" fill="#e6edf3" opacity="0.65">
+      <animate attributeName="opacity" values="0.65;0.16;0.65" dur="3.1s" begin="0.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="486.9" cy="67.4" r="1.00" fill="#e6edf3" opacity="0.41">
+      <animate attributeName="opacity" values="0.41;0.10;0.41" dur="3.9s" begin="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1023.0" cy="192.5" r="0.75" fill="#e6edf3" opacity="0.73">
+      <animate attributeName="opacity" values="0.73;0.18;0.73" dur="3.6s" begin="3.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="602.5" cy="112.1" r="1.57" fill="#e6edf3" opacity="0.57">
+      <animate attributeName="opacity" values="0.57;0.14;0.57" dur="5.5s" begin="2.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="278.1" cy="70.2" r="0.92" fill="#e6edf3" opacity="0.35">
+      <animate attributeName="opacity" values="0.35;0.09;0.35" dur="5.2s" begin="1.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="522.4" cy="71.6" r="1.35" fill="#e6edf3" opacity="0.43">
+      <animate attributeName="opacity" values="0.43;0.11;0.43" dur="4.8s" begin="2.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="937.1" cy="179.9" r="1.17" fill="#e6edf3" opacity="0.66">
+      <animate attributeName="opacity" values="0.66;0.16;0.66" dur="4.8s" begin="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="988.4" cy="127.7" r="1.39" fill="#e6edf3" opacity="0.49">
+      <animate attributeName="opacity" values="0.49;0.12;0.49" dur="4.7s" begin="1.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="844.6" cy="180.1" r="1.26" fill="#e6edf3" opacity="0.71">
+      <animate attributeName="opacity" values="0.71;0.18;0.71" dur="5.5s" begin="1.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="960.7" cy="207.3" r="1.45" fill="#e6edf3" opacity="0.32">
+      <animate attributeName="opacity" values="0.32;0.08;0.32" dur="5.1s" begin="3.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="648.3" cy="164.5" r="0.94" fill="#e6edf3" opacity="0.57">
+      <animate attributeName="opacity" values="0.57;0.14;0.57" dur="4.3s" begin="3.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1005.1" cy="158.7" r="0.96" fill="#e6edf3" opacity="0.27">
+      <animate attributeName="opacity" values="0.27;0.07;0.27" dur="2.8s" begin="0.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="409.7" cy="74.8" r="1.29" fill="#e6edf3" opacity="0.43">
+      <animate attributeName="opacity" values="0.43;0.11;0.43" dur="5.3s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="495.9" cy="82.3" r="1.60" fill="#e6edf3" opacity="0.70">
+      <animate attributeName="opacity" values="0.70;0.17;0.70" dur="4.8s" begin="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="948.1" cy="101.1" r="0.73" fill="#e6edf3" opacity="0.68">
+      <animate attributeName="opacity" values="0.68;0.17;0.68" dur="4.8s" begin="1.9s" repeatCount="indefinite"/>
+    </circle>
+
+      <!-- aurora -->
+    <path fill="none" stroke="url(#accent)" stroke-width="36" stroke-linecap="round"
+      opacity="0.17" filter="url(#soft)">
+      <animate attributeName="d" dur="16s" repeatCount="indefinite"
+        calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1" keyTimes="0;0.33;0.66;1"
+        values="M 70.0 118.6 C 99.4 113.3 187.8 85.5 246.7 87.0 C 305.6 88.5 364.4 128.9 423.3 127.4 C 482.2 126.0 541.1 76.7 600.0 78.1 C 658.9 79.6 717.8 137.8 776.7 136.3 C 835.6 134.8 894.4 67.8 953.3 69.3 C 1012.2 70.8 1100.6 132.5 1130.0 145.1 ;M 70.0 73.7 C 99.4 80.6 187.8 116.7 246.7 114.8 C 305.6 112.9 364.4 60.3 423.3 62.2 C 482.2 64.1 541.1 128.2 600.0 126.3 C 658.9 124.4 717.8 48.8 776.7 50.7 C 835.6 52.7 894.4 139.7 953.3 137.8 C 1012.2 135.9 1100.6 55.7 1130.0 39.2 ;M 70.0 126.1 C 99.4 121.9 187.8 99.6 246.7 100.8 C 305.6 102.0 364.4 134.3 423.3 133.2 C 482.2 132.0 541.1 92.5 600.0 93.7 C 658.9 94.9 717.8 141.4 776.7 140.2 C 835.6 139.0 894.4 85.5 953.3 86.6 C 1012.2 87.8 1100.6 137.2 1130.0 147.3 ;M 70.0 118.6 C 99.4 113.3 187.8 85.5 246.7 87.0 C 305.6 88.5 364.4 128.9 423.3 127.4 C 482.2 126.0 541.1 76.7 600.0 78.1 C 658.9 79.6 717.8 137.8 776.7 136.3 C 835.6 134.8 894.4 67.8 953.3 69.3 C 1012.2 70.8 1100.6 132.5 1130.0 145.1 "/>
+    </path>
+    <path fill="none" stroke="url(#accent)" stroke-width="50" stroke-linecap="round"
+      opacity="0.12" filter="url(#soft)">
+      <animate attributeName="d" dur="21s" repeatCount="indefinite"
+        calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1" keyTimes="0;0.33;0.66;1"
+        values="M 70.0 158.4 C 99.4 151.3 187.8 113.6 246.7 115.6 C 305.6 117.6 364.4 172.4 423.3 170.4 C 482.2 168.4 541.1 101.7 600.0 103.7 C 658.9 105.7 717.8 184.3 776.7 182.3 C 835.6 180.3 894.4 89.7 953.3 91.7 C 1012.2 93.7 1100.6 177.2 1130.0 194.3 ;M 70.0 97.7 C 99.4 106.9 187.8 155.9 246.7 153.3 C 305.6 150.7 364.4 79.5 423.3 82.1 C 482.2 84.7 541.1 171.4 600.0 168.8 C 658.9 166.3 717.8 64.0 776.7 66.6 C 835.6 69.2 894.4 187.0 953.3 184.4 C 1012.2 181.8 1100.6 73.3 1130.0 51.0 ;M 70.0 168.5 C 99.4 162.8 187.8 132.7 246.7 134.3 C 305.6 135.9 364.4 179.7 423.3 178.1 C 482.2 176.5 541.1 123.1 600.0 124.7 C 658.9 126.3 717.8 189.3 776.7 187.7 C 835.6 186.1 894.4 113.6 953.3 115.2 C 1012.2 116.8 1100.6 183.5 1130.0 197.2 ;M 70.0 158.4 C 99.4 151.3 187.8 113.6 246.7 115.6 C 305.6 117.6 364.4 172.4 423.3 170.4 C 482.2 168.4 541.1 101.7 600.0 103.7 C 658.9 105.7 717.8 184.3 776.7 182.3 C 835.6 180.3 894.4 89.7 953.3 91.7 C 1012.2 93.7 1100.6 177.2 1130.0 194.3 "/>
+    </path>
+    <path fill="none" stroke="url(#accent)" stroke-width="26" stroke-linecap="round"
+      opacity="0.09" filter="url(#soft)">
+      <animate attributeName="d" dur="26s" repeatCount="indefinite"
+        calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1;0.42 0 0.58 1" keyTimes="0;0.33;0.66;1"
+        values="M 70.0 90.4 C 99.4 86.4 187.8 65.1 246.7 66.2 C 305.6 67.3 364.4 98.3 423.3 97.2 C 482.2 96.0 541.1 58.3 600.0 59.5 C 658.9 60.6 717.8 105.0 776.7 103.9 C 835.6 102.8 894.4 51.6 953.3 52.7 C 1012.2 53.8 1100.6 101.0 1130.0 110.7 ;M 70.0 56.1 C 99.4 61.3 187.8 89.0 246.7 87.5 C 305.6 86.0 364.4 45.8 423.3 47.3 C 482.2 48.8 541.1 97.8 600.0 96.3 C 658.9 94.8 717.8 37.0 776.7 38.5 C 835.6 40.0 894.4 106.6 953.3 105.1 C 1012.2 103.6 1100.6 42.3 1130.0 29.7 ;M 70.0 96.1 C 99.4 92.9 187.8 75.9 246.7 76.8 C 305.6 77.7 364.4 102.4 423.3 101.5 C 482.2 100.6 541.1 70.5 600.0 71.4 C 658.9 72.3 717.8 107.8 776.7 106.9 C 835.6 106.0 894.4 65.1 953.3 66.0 C 1012.2 66.9 1100.6 104.6 1130.0 112.3 ;M 70.0 90.4 C 99.4 86.4 187.8 65.1 246.7 66.2 C 305.6 67.3 364.4 98.3 423.3 97.2 C 482.2 96.0 541.1 58.3 600.0 59.5 C 658.9 60.6 717.8 105.0 776.7 103.9 C 835.6 102.8 894.4 51.6 953.3 52.7 C 1012.2 53.8 1100.6 101.0 1130.0 110.7 "/>
+    </path>
+
+      <!-- shooting star: brief streak every 16s -->
+      <g opacity="0">
+        <animate attributeName="opacity" dur="16s" repeatCount="indefinite"
+          values="0;0;1;0;0" keyTimes="0;0.71;0.745;0.78;1"/>
+        <line x1="0" y1="0" x2="46" y2="14" stroke="#e6edf3" stroke-width="1.6" stroke-linecap="round">
+          <animateTransform attributeName="transform" type="translate" dur="16s" repeatCount="indefinite"
+            values="880 60; 880 60; 640 140; 640 140" keyTimes="0;0.71;0.78;1"/>
+        </line>
+      </g>
+
+      <!-- mountains: far ridge is the real contribution histogram -->
+      <g>
+        <path d="M 60.0 278.7 C 63.6 276.4 74.4 264.2 81.6 264.5 C 88.8 264.9 96.0 277.7 103.2 281.0 C 110.4 284.3 117.6 285.3 124.8 284.5 C 132.0 283.8 139.2 277.2 146.4 276.5 C 153.6 275.7 160.8 281.0 168.0 280.0 C 175.2 279.0 182.4 275.8 189.6 270.5 C 196.8 265.2 204.0 248.7 211.2 248.3 C 218.4 247.8 225.6 266.7 232.8 267.8 C 240.0 268.8 247.2 254.4 254.4 254.5 C 261.6 254.7 268.8 263.9 276.0 268.9 C 283.2 273.9 290.4 282.5 297.6 284.7 C 304.8 286.9 312.0 284.4 319.2 282.0 C 326.4 279.5 333.6 270.6 340.8 270.2 C 348.0 269.8 355.2 283.1 362.4 279.4 C 369.6 275.7 376.8 248.5 384.0 247.9 C 391.2 247.4 398.4 271.4 405.6 276.2 C 412.8 280.9 420.0 277.1 427.2 276.6 C 434.4 276.2 441.6 272.6 448.8 273.4 C 456.0 274.3 463.2 286.5 470.4 281.6 C 477.6 276.8 484.8 245.9 492.0 244.1 C 499.2 242.3 506.4 264.8 513.6 270.8 C 520.8 276.9 528.0 280.5 535.2 280.2 C 542.4 279.9 549.6 270.3 556.8 269.1 C 564.0 267.8 571.2 272.7 578.4 272.8 C 585.6 272.8 592.8 272.0 600.0 269.2 C 607.2 266.5 614.4 255.7 621.6 256.2 C 628.8 256.6 636.0 268.9 643.2 271.8 C 650.4 274.7 657.6 271.0 664.8 273.7 C 672.0 276.5 679.2 289.3 686.4 288.1 C 693.6 286.9 700.8 270.4 708.0 266.5 C 715.2 262.6 722.4 273.7 729.6 264.5 C 736.8 255.4 744.0 216.2 751.2 211.8 C 758.4 207.4 765.6 238.6 772.8 238.1 C 780.0 237.6 787.2 205.7 794.4 208.6 C 801.6 211.5 808.8 253.3 816.0 255.7 C 823.2 258.0 830.4 234.1 837.6 222.6 C 844.8 211.1 852.0 185.7 859.2 186.8 C 866.4 188.0 873.6 218.9 880.8 229.5 C 888.0 240.2 895.2 250.2 902.4 250.5 C 909.6 250.9 916.8 230.0 924.0 231.6 C 931.2 233.3 938.4 261.3 945.6 260.5 C 952.8 259.7 960.0 230.9 967.2 226.6 C 974.4 222.3 981.6 231.6 988.8 234.7 C 996.0 237.8 1003.2 242.7 1010.4 245.2 C 1017.6 247.7 1024.8 253.2 1032.0 249.7 C 1039.2 246.2 1046.4 224.3 1053.6 224.2 C 1060.8 224.1 1068.0 247.5 1075.2 249.2 C 1082.4 251.0 1089.6 249.6 1096.8 234.9 C 1104.0 220.2 1111.2 163.7 1118.4 161.0 C 1125.6 158.3 1136.4 209.1 1140.0 218.7 L 1140.0 400 L 60.0 400 Z" fill="#1b2230"/>
+        <path d="M 60.0 278.7 C 63.6 276.4 74.4 264.2 81.6 264.5 C 88.8 264.9 96.0 277.7 103.2 281.0 C 110.4 284.3 117.6 285.3 124.8 284.5 C 132.0 283.8 139.2 277.2 146.4 276.5 C 153.6 275.7 160.8 281.0 168.0 280.0 C 175.2 279.0 182.4 275.8 189.6 270.5 C 196.8 265.2 204.0 248.7 211.2 248.3 C 218.4 247.8 225.6 266.7 232.8 267.8 C 240.0 268.8 247.2 254.4 254.4 254.5 C 261.6 254.7 268.8 263.9 276.0 268.9 C 283.2 273.9 290.4 282.5 297.6 284.7 C 304.8 286.9 312.0 284.4 319.2 282.0 C 326.4 279.5 333.6 270.6 340.8 270.2 C 348.0 269.8 355.2 283.1 362.4 279.4 C 369.6 275.7 376.8 248.5 384.0 247.9 C 391.2 247.4 398.4 271.4 405.6 276.2 C 412.8 280.9 420.0 277.1 427.2 276.6 C 434.4 276.2 441.6 272.6 448.8 273.4 C 456.0 274.3 463.2 286.5 470.4 281.6 C 477.6 276.8 484.8 245.9 492.0 244.1 C 499.2 242.3 506.4 264.8 513.6 270.8 C 520.8 276.9 528.0 280.5 535.2 280.2 C 542.4 279.9 549.6 270.3 556.8 269.1 C 564.0 267.8 571.2 272.7 578.4 272.8 C 585.6 272.8 592.8 272.0 600.0 269.2 C 607.2 266.5 614.4 255.7 621.6 256.2 C 628.8 256.6 636.0 268.9 643.2 271.8 C 650.4 274.7 657.6 271.0 664.8 273.7 C 672.0 276.5 679.2 289.3 686.4 288.1 C 693.6 286.9 700.8 270.4 708.0 266.5 C 715.2 262.6 722.4 273.7 729.6 264.5 C 736.8 255.4 744.0 216.2 751.2 211.8 C 758.4 207.4 765.6 238.6 772.8 238.1 C 780.0 237.6 787.2 205.7 794.4 208.6 C 801.6 211.5 808.8 253.3 816.0 255.7 C 823.2 258.0 830.4 234.1 837.6 222.6 C 844.8 211.1 852.0 185.7 859.2 186.8 C 866.4 188.0 873.6 218.9 880.8 229.5 C 888.0 240.2 895.2 250.2 902.4 250.5 C 909.6 250.9 916.8 230.0 924.0 231.6 C 931.2 233.3 938.4 261.3 945.6 260.5 C 952.8 259.7 960.0 230.9 967.2 226.6 C 974.4 222.3 981.6 231.6 988.8 234.7 C 996.0 237.8 1003.2 242.7 1010.4 245.2 C 1017.6 247.7 1024.8 253.2 1032.0 249.7 C 1039.2 246.2 1046.4 224.3 1053.6 224.2 C 1060.8 224.1 1068.0 247.5 1075.2 249.2 C 1082.4 251.0 1089.6 249.6 1096.8 234.9 C 1104.0 220.2 1111.2 163.7 1118.4 161.0 C 1125.6 158.3 1136.4 209.1 1140.0 218.7 "
+          fill="none" stroke="url(#accent)" stroke-width="1.5" opacity="0.35"/>
+      </g>
+      <path d="M 60.0 286.5 C 63.6 280.6 74.4 249.3 81.6 251.0 C 88.8 252.7 96.0 287.4 103.2 296.5 C 110.4 305.5 117.6 306.4 124.8 305.3 C 132.0 304.2 139.2 289.9 146.4 289.9 C 153.6 290.0 160.8 303.4 168.0 305.6 C 175.2 307.7 182.4 304.3 189.6 302.8 C 196.8 301.3 204.0 298.3 211.2 296.4 C 218.4 294.5 225.6 288.8 232.8 291.4 C 240.0 294.0 247.2 311.7 254.4 312.2 C 261.6 312.8 268.8 295.5 276.0 294.5 C 283.2 293.4 290.4 306.3 297.6 306.1 C 304.8 305.9 312.0 299.7 319.2 293.2 C 326.4 286.6 333.6 267.6 340.8 266.9 C 348.0 266.2 355.2 281.9 362.4 288.9 C 369.6 296.0 376.8 310.7 384.0 309.3 C 391.2 307.8 398.4 282.1 405.6 280.3 C 412.8 278.5 420.0 298.1 427.2 298.4 C 434.4 298.8 441.6 279.6 448.8 282.3 C 456.0 285.0 463.2 309.1 470.4 314.7 C 477.6 320.3 484.8 313.5 492.0 315.9 C 499.2 318.3 506.4 328.5 513.6 329.2 C 520.8 330.0 528.0 322.1 535.2 320.4 C 542.4 318.7 549.6 321.0 556.8 319.2 C 564.0 317.4 571.2 309.8 578.4 309.6 C 585.6 309.3 592.8 315.9 600.0 317.6 C 607.2 319.3 614.4 319.8 621.6 319.8 C 628.8 319.8 636.0 316.7 643.2 317.5 C 650.4 318.3 657.6 324.2 664.8 324.3 C 672.0 324.5 679.2 322.3 686.4 318.6 C 693.6 314.9 700.8 301.0 708.0 302.1 C 715.2 303.2 722.4 322.2 729.6 325.2 C 736.8 328.3 744.0 320.7 751.2 320.2 C 758.4 319.7 765.6 321.9 772.8 322.2 C 780.0 322.4 787.2 324.8 794.4 321.9 C 801.6 318.9 808.8 304.2 816.0 304.5 C 823.2 304.8 830.4 321.6 837.6 323.9 C 844.8 326.1 852.0 317.9 859.2 318.2 C 866.4 318.5 873.6 324.0 880.8 325.4 C 888.0 326.9 895.2 328.5 902.4 327.1 C 909.6 325.8 916.8 320.5 924.0 317.4 C 931.2 314.3 938.4 308.7 945.6 308.6 C 952.8 308.5 960.0 317.4 967.2 316.7 C 974.4 316.1 981.6 304.4 988.8 304.7 C 996.0 305.0 1003.2 315.1 1010.4 318.4 C 1017.6 321.7 1024.8 323.6 1032.0 324.3 C 1039.2 324.9 1046.4 321.6 1053.6 322.1 C 1060.8 322.5 1068.0 326.6 1075.2 327.0 C 1082.4 327.5 1089.6 326.9 1096.8 324.8 C 1104.0 322.8 1111.2 315.0 1118.4 314.7 C 1125.6 314.5 1136.4 322.0 1140.0 323.5 L 1140.0 400 L 60.0 400 Z" fill="#131a26">
+        <animateTransform attributeName="transform" type="translate" dur="26s" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" keyTimes="0;0.5;1" values="0 0;-9 0;0 0"/>
+      </path>
+      <rect x="110" y="250" width="980" height="90" fill="url(#mist)">
+        <animateTransform attributeName="transform" type="translate" dur="30s" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" keyTimes="0;0.5;1" values="-18 0;18 0;-18 0"/>
+      </rect>
+      <path d="M 60.0 385.2 C 90.0 383.1 180.0 373.0 240.0 372.3 C 300.0 371.6 360.0 381.6 420.0 380.9 C 480.0 380.2 540.0 368.2 600.0 368.0 C 660.0 367.8 720.0 379.3 780.0 379.8 C 840.0 380.4 900.0 370.5 960.0 371.2 C 1020.0 371.9 1110.0 382.0 1140.0 384.2 L 1140.0 400 L 60.0 400 Z" fill="#0a0e14">
+        <animateTransform attributeName="transform" type="translate" dur="20s" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" keyTimes="0;0.5;1" values="0 0;12 0;0 0"/>
+      </path>
+
+      <!-- caption -->
+      <text x="180" y="378" font-size="13"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+        <tspan fill="#7ee787">❯</tspan> <tspan fill="#8b949e">render --terrain contributions@2026</tspan>
+        <tspan fill="#6e7681"> · 11,324 peaks</tspan>
+      </text>
+    </g>
+
+    <rect x="150.5" y="20.5" width="899" height="379" rx="15.5"
+      fill="none" stroke="#30363d" stroke-width="1"/>
+    <line x1="166" y1="21" x2="1034" y2="21"
+      stroke="url(#accent)" stroke-width="1.5" opacity="0.55"/>
+  </g>
+</svg>
